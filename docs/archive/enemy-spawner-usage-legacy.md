@@ -1,3 +1,4 @@
+<!-- 보관: 이전 EnemySpawner 사용 안내. 예시 경로와 호출 방식이 현재 저장소와 다를 수 있습니다. 현재 구조는 ../ARCHITECTURE.md 를 참고하세요. -->
 # EnemySpawner 시스템 사용 가이드
 
 ## 개요

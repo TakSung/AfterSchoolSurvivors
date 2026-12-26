@@ -1,3 +1,4 @@
+<!-- 보관: 2025-08-06 아키텍처 개선 계획. 제안과 예시를 포함한 과거 문서이며 현재 구현 설명은 ../ARCHITECTURE.md 를 참고하세요. -->
 # 방과후생존 게임 아키텍처 개선 계획서
 
 > **작성일**: 2025-08-06  
@@ -12,7 +13,7 @@
 현재 TaskMaster에서 생성된 "방과후생존" 게임 개발 태스크들을 분석한 결과, 다음과 같은 아키텍처적 개선점들이 발견되었습니다:
 
 #### 1. 의존성 문서와 태스크 간 불일치
-- **문제**: `docs/game-dependencies.md`에서 제안한 현대적 라이브러리 스택(NumPy, Numba, Pymunk 등)이 태스크에 반영되지 않음
+- **문제**: `game-dependencies-research-2024-2025.md`에서 제안한 현대적 라이브러리 스택(NumPy, Numba, Pymunk 등)이 태스크에 반영되지 않음
 - **영향**: 성능 최적화 기회 손실, 40+ FPS 목표 달성 어려움
 
 #### 2. 성능 최적화 전략 부족
@@ -273,7 +274,7 @@ def update_movement_batch(positions, velocities, delta_time):
 
 ## 🔄 현대적 라이브러리 스택 통합
 
-### 1. docs/game-dependencies.md 기반 구현
+### 1. game-dependencies-research-2024-2025.md 기반 구현
 현재 의존성 문서에서 제안된 라이브러리들을 실제 아키텍처에 통합:
 
 #### 핵심 게임 엔진

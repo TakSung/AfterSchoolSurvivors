@@ -1,3 +1,4 @@
+<!-- 보관: 루트의 임시 개발 메모 원본. 날짜와 맥락이 불명확한 메모를 삭제하지 않고 이동했습니다. -->
 tests/total/system/test_enemy_system.py  에 enemy_movement_system 사용한 pygame 코드를 작성해줘. 10초마다 플러이어의 위치가 변경되고, 계속해서 적이 플레이어를 따라다니세 하는 프로그램을 작성해줘
 
 
