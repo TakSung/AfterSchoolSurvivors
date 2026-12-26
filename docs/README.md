@@ -10,7 +10,7 @@
 | [개발 가이드](./DEVELOPMENT_GUIDE.md) | 환경 설정, 실행, 테스트, 코드 품질 검사 |
 | [아키텍처 안내](./ARCHITECTURE.md) | 현재 소스 트리와 ECS 구성, 알려진 구현 차이 |
 | [개발 기록 안내](./DEVELOPMENT_LOG.md) | 날짜별 회의·인터뷰·수업·개발 메모 |
-| [보관 문서](./archive/README.md) | 이전 조사·계획·임시 메모의 보존 위치 |
+| [보관 문서](./archive/README.md) | 이전 PRD·조사·계획·임시 메모의 보존 위치 |
 
 ## 기획 및 의사결정 기록
 
